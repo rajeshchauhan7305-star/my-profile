@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rajesh-portfolio
+    runtime: node
+    buildCommand: yarn install
+    startCommand: yarn start
