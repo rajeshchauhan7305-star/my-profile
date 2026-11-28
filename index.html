@@ -3,192 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Web Profile</title>
-
+    <meta name="description" content="Portfolio of Rajesh Chauhan - Cyber Security and Computer Science professional.">
+    <title>Rajesh Chauhan | Cyber Security</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
 
-    <!-- Navigation -->
-    <nav>
-        <div class="logo">My<span>Profile</span></div>
-
-        <div class="links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
-
-
-    <!-- Home -->
-    <section class="hero" id="home">
-
-        <div class="profile">
-
-            <img src="https://png.pngtree.com/thumb_back/fh260/background/20250227/pngtree-modern-office-scene-with-hr-manager-at-work-image_17006407.jpg" alt="profile photo">
-
-            <h1>Hello, I'm <span>Rajesh</span></h1>
-
-            <h3>B.Sc. Computer Science Student | Web Developer</h3>
-
-            <p>
-                I am passionate about technology, web development
-                and building useful digital projects.
-            </p>
-
-            <div class="buttons">
-                <a href="#projects">View Projects</a>
-                <a href="#contact">Contact Me</a>
+    <header class="topbar">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Go to home">
+                <span class="brand-mark">RC</span>
+                <span>Rajesh Chauhan</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a class="active" href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact" class="nav-cta">Let's Talk</a>
             </div>
+        </nav>
+    </header>
 
-        </div>
-
-    </section>
-
-
-    <!-- About -->
-    <section id="about">
-
-        <h2 class="title">About <span>Me</span></h2>
-
-        <div class="about">
-
-            <p>
-                Hello! I am Rajesh, a Computer Science student interested
-                in web development and programming. I enjoy creating
-                modern, responsive and useful websites.
-            </p>
-
-            <br>
-
-            <p>
-                My goal is to improve my technical skills and build
-                real-world projects that can be used in college as well
-                as professional environments.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Skills -->
-    <section id="skills">
-
-        <h2 class="title">My <span>Skills</span></h2>
-
-        <div class="skills">
-
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Java</div>
-            <div class="skill">C++</div>
-            <div class="skill">Python</div>
-            <div class="skill">SQL</div>
-            <div class="skill">GitHub</div>
-            <div class="skill">Responsive Design</div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Projects -->
-    <section id="projects">
-
-        <h2 class="title">My <span>Projects</span></h2>
-
-        <div class="projects">
-
-            <div class="card">
-
-                <h3>Smart CGPA Calculator</h3>
-
-                <p>
-                    A mobile-friendly CGPA calculator that allows
-                    students to calculate CGPA, percentage and
-                    maintain their academic results.
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content reveal">
+                <div class="availability"><span></span> Open to Internship Opportunities</div>
+                <p class="eyebrow">Cyber Security &amp; Information Technology</p>
+                <h1>Building secure<br><em>digital experiences.</em></h1>
+                <p class="hero-copy">
+                    B.Sc. Computer Science student specializing in cyber security,
+                    ethical hacking, Python development and practical SOC operations.
                 </p>
-
+                <div class="hero-actions">
+                    <a class="button primary" href="#projects">Explore My Work <span>↗</span></a>
+                    <a class="button secondary" href="#contact">Contact Me</a>
+                </div>
+                <div class="quick-stats">
+                    <div><strong>2027</strong><span>Graduation</span></div>
+                    <div><strong>AI + SOC</strong><span>Core Interests</span></div>
+                    <div><strong>India</strong><span>Based in Maharashtra</span></div>
+                </div>
             </div>
 
+            <div class="hero-visual reveal">
+                <div class="portrait-frame">
+                    <div class="frame-grid"></div>
+                    <img src="assets/profile.jpg" alt="Portrait of Rajesh Chauhan">
+                    <div class="status-card">
+                        <span class="status-icon">✓</span>
+                        <div><strong>Security Mindset</strong><small>Learning &amp; Growing</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <div class="card">
-
-                <h3>Student Utility Website</h3>
-
-                <p>
-                    A collection of useful student tools designed
-                    to make everyday academic activities easier.
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow">01 / About</p>
+                    <h2>Driven by curiosity,<br><span>focused on security.</span></h2>
+                </div>
+                <p class="heading-copy">
+                    I combine academic knowledge with hands-on practice to understand
+                    how systems work, where they are vulnerable, and how to make them stronger.
                 </p>
-
             </div>
-
-
-            <div class="card">
-
-                <h3>Personal Portfolio</h3>
-
-                <p>
-                    A modern responsive portfolio website showcasing
-                    my skills, projects and professional profile.
-                </p>
-
+            <div class="about-grid">
+                <article class="about-card reveal">
+                    <span class="card-number">01</span>
+                    <h3>My Mission</h3>
+                    <p>To build a career in cyber security and contribute to secure teams through continuous learning and practical problem-solving.</p>
+                </article>
+                <article class="about-card reveal">
+                    <span class="card-number">02</span>
+                    <h3>My Approach</h3>
+                    <p>I focus on fundamentals: networking, security principles, responsible testing, and clear communication.</p>
+                </article>
+                <article class="about-card reveal">
+                    <span class="card-number">03</span>
+                    <h3>My Goal</h3>
+                    <p>To grow into a cyber security analyst capable of defending real-world infrastructure and supporting security operations.</p>
+                </article>
             </div>
+        </section>
 
-        </div>
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow">02 / Expertise</p>
+                    <h2>Technical <span>skills.</span></h2>
+                </div>
+                <p class="heading-copy">A growing toolkit built around development, data, security and collaborative engineering.</p>
+            </div>
+            <div class="skills-layout">
+                <div class="skill-panel reveal">
+                    <h3>Programming &amp; Web</h3>
+                    <div class="skill-tags">
+                        <span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-panel reveal">
+                    <h3>Cyber Security</h3>
+                    <div class="skill-tags">
+                        <span>Network Security</span><span>Ethical Hacking</span><span>Security Awareness</span>
+                    </div>
+                </div>
+                <div class="skill-panel reveal">
+                    <h3>Data &amp; Tools</h3>
+                    <div class="skill-tags">
+                        <span>SQL</span><span>Git &amp; GitHub</span><span>VS Code</span><span>MS Excel</span>
+                    </div>
+                </div>
+                <div class="interest-panel reveal">
+                    <p class="eyebrow">Current Focus</p>
+                    <ul>
+                        <li><span>01</span> SOC Operations</li>
+                        <li><span>02</span> Vulnerability Assessment</li>
+                        <li><span>03</span> Ethical Hacking</li>
+                        <li><span>04</span> AI-Based Security Tools</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    </section>
+        <section class="section projects-section" id="projects">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow">03 / Selected Work</p>
+                    <h2>Projects with <span>purpose.</span></h2>
+                </div>
+                <a class="text-link" href="https://github.com/rajeshchauhan7305-star" target="_blank" rel="noopener">View GitHub ↗</a>
+            </div>
+            <div class="project-grid">
+                <article class="project-card featured reveal">
+                    <div class="project-top">
+                        <span class="project-index">01</span>
+                        <span class="project-type">AI Application</span>
+                    </div>
+                    <div class="project-icon">AI</div>
+                    <h3>AI Interviewer</h3>
+                    <p>An interactive interview practice application that gives users an engaging environment to prepare for real interviews.</p>
+                    <div class="project-tech"><span>Python</span><span>HTML</span><span>CSS</span></div>
+                    <a href="https://ai-interviewer-tovl.onrender.com" target="_blank" rel="noopener">View Project <span>↗</span></a>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-top">
+                        <span class="project-index">02</span>
+                        <span class="project-type">Security Lab</span>
+                    </div>
+                    <div class="project-icon">SEC</div>
+                    <h3>Cyber Security Toolkit</h3>
+                    <p>A practical learning project focused on security fundamentals, awareness and defensive concepts.</p>
+                    <div class="project-tech"><span>Security</span><span>Network</span></div>
+                    <a href="#contact">Learn More <span>↗</span></a>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-top">
+                        <span class="project-index">03</span>
+                        <span class="project-type">Utility</span>
+                    </div>
+                    <div class="project-icon">WEB</div>
+                    <h3>Student Utility Platform</h3>
+                    <p>A responsive web platform designed to simplify academic activities and improve everyday student productivity.</p>
+                    <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="#contact">Project Details <span>↗</span></a>
+                </article>
+            </div>
+        </section>
 
+        <section class="section" id="education">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow">04 / Journey</p>
+                    <h2>Education &amp; <span>learning.</span></h2>
+                </div>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <time>2023 — 2027</time>
+                    <div><span class="timeline-dot"></span><h3>Bachelor of Science in Computer Science</h3><p>Saket College of Arts, Science and Commerce, University of Mumbai</p></div>
+                    <strong>CGPA 7.90</strong>
+                </article>
+                <article class="timeline-item reveal">
+                    <time>2024</time>
+                    <div><span class="timeline-dot"></span><h3>Higher Secondary Certificate (12th)</h3><p>DRT Kashinath Bhva Bhis Kind High School — Bhiwandi</p></div>
+                    <strong>61.80%</strong>
+                </article>
+                <article class="timeline-item reveal">
+                    <time>2022</time>
+                    <div><span class="timeline-dot"></span><h3>Secondary School Certificate (10th)</h3><p>B.P.K.C.E. Dr. Ezra Inter College — Bhadohi, UP</p></div>
+                    <strong>67.33%</strong>
+                </article>
+                <article class="timeline-item reveal">
+                    <time>Certificate</time>
+                    <div><span class="timeline-dot"></span><h3>Diploma in Software Application</h3><p>RGS Computer Institute, Diva</p></div>
+                    <strong>Certified</strong>
+                </article>
+            </div>
+        </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
+        <section class="contact-section" id="contact">
+            <div class="contact-inner reveal">
+                <p class="eyebrow">05 / Contact</p>
+                <h2>Let's build something<br><span>secure together.</span></h2>
+                <p>Open to internships, entry-level roles and meaningful collaborations in cyber security.</p>
+                <div class="contact-links">
+                    <a href="mailto:rajeshchauhan7305@gmail.com"><span>Email</span><strong>rajeshchauhan7305@gmail.com ↗</strong></a>
+                    <a href="https://www.linkedin.com/in/rajesh-chauhan-328543353" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Connect professionally ↗</strong></a>
+                    <a href="https://github.com/rajeshchauhan7305-star" target="_blank" rel="noopener"><span>GitHub</span><strong>Explore my code ↗</strong></a>
+                    <a href="https://wa.me/918957914892" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+91 89579 14892 ↗</strong></a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-        <h2 class="title">Contact <span>Me</span></h2>
-
-        <p>
-            📧 Email:
-            <a href="mailto:yourmail@gmail.com">
-                yourmail@gmail.com
-            </a>
-        </p>
-
-        <p>
-            💼 LinkedIn:
-            <a href="#" target="_blank">
-                My LinkedIn
-            </a>
-        </p>
-
-        <p>
-            💻 GitHub:
-            <a href="#" target="_rajeshchauhan7305-star">
-                My GitHub
-            </a>
-        </p>
-
-        <div class="buttons">
-            <a href="https://wa.me/918957914892">
-                WhatsApp Me
-            </a>
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
     <footer>
-        © 2026 Rajesh | Personal Web Profile
+        <a class="brand" href="#home"><span class="brand-mark">RC</span><span>Rajesh Chauhan</span></a>
+        <p>© <span id="year"></span> Rajesh Chauhan. All rights reserved.</p>
+        <a href="#home" class="back-top">Back to top ↑</a>
     </footer>
 
-
     <script src="script.js"></script>
-
 </body>
 </html>
